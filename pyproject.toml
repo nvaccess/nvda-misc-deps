@@ -1,15 +1,15 @@
 [project]
 name = "nvda-misc-deps"
-version = "20250925"
+version = "20261127"
 readme = "readme.md"
-requires-python = ">=3.13,<3.14"
+requires-python = ">=3.15,<3.16"
 
 [project.urls]
 Homepage = "https://www.nvaccess.org/"
 Repository = "https://github.com/nvaccess/nvda-misc-deps.git"
 
 [build-system]
-requires = ["setuptools~=72.0"]
+requires = ["setuptools~=84.2"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
